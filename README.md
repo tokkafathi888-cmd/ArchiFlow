@@ -1,30 +1,21 @@
 # ArchiFlow
 
-## About the Project
-ArchiFlow is an early-stage architectural design and automation toolkit intended for architecture students, interior designers, and professionals.
+Open-source architectural planning toolkit for students and designers. MIT licensed.
 
-## Current Features
-- Gross and net area calculation.
-- Circulation area calculation.
-- Preliminary occupancy estimation.
-- Architectural space planning.
+## Try the browser beta
+Open `index.html` in a modern browser. No installation or account required. For hosted access, enable GitHub Pages from Settings > Pages > Deploy from a branch > main > / (root).
 
-## Getting Started
-Install Python 3, download the space_calculator.py file, and run:
+## Calculators
+- Space: enter rectangular dimensions, circulation percentage and area per person. Example: 20 × 15 m, 25% circulation, 2 m²/person gives 300 m² gross, 225 m² usable and 112 people.
+- Parking: enter rectangular site dimensions, bay width/depth and aisle width. Example: 25 × 32 m with 2.5 × 5 m bays and 6 m aisles gives 40 spaces before exclusions.
 
-`python space_calculator.py`
+These are preliminary estimates, not building code compliance checks. Parking excludes turning ends, ramps, accessible spaces, columns and setbacks. Diagrams are schematic.
 
-## Future Development
-- Solar and wind analysis.
-- Architectural zoning tools.
-- 3ds Max automation.
-- Revit workflow integration.
-- Sustainable architectural design tools.
+## Python and tests
+Run `python space_calculator.py` for the CLI. Run `python -m unittest discover -v` for automated Python tests. GitHub Actions runs tests on pushes and pull requests.
 
-## Project Mission
-Make architectural planning and automation tools more accessible to students and independent designers.
+## Feedback
+Use the repository Issues tab and Student feedback template. Do not include personal or confidential data. Actual student feedback is pending.
 
-## Project Status
-Early-stage development with AI-assisted coding. Community feedback and contributions are welcome.
-
-Preliminary calculations must be verified against applicable building codes.
+## Roadmap
+Solar and wind analysis, zoning, sustainable design, Revit and 3ds Max integration.
