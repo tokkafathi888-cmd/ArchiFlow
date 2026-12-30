@@ -5,10 +5,12 @@
 import math
 
 def calculate_space(length, width, area_per_person, circulation):
+    if not all(math.isfinite(v) for v in (length, width, area_per_person, circulation)):
+        raise ValueError('Inputs must be finite.')
     if length <= 0 or width <= 0 or area_per_person <= 0:
         raise ValueError("Dimensions and area per person must be positive.")
     if not 0 <= circulation < 100:
-        raise ValueError("Circulation must be between 0 and 99 percent.")
+        raise ValueError("Circulation must be at least 0 and below 100 percent.")
 
     gross_area = length * width
     circulation_area = gross_area * circulation / 100
